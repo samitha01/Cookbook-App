@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cookbook</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>My Cookbook</h1>
+
+    <!-- Add Recipe Form -->
+    <div class="form-container">
+      <input type="text" id="recipeName" placeholder="Recipe Name" />
+      <input type="text" id="recipeIngredients" placeholder="Ingredients (comma separated)" />
+      <textarea id="recipeSteps" placeholder="Steps"></textarea>
+      <button id="addRecipeButton">Add Recipe</button>
+    </div>
+
+    <!-- Recipe List -->
+    <div id="recipeList" class="recipe-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
